@@ -1,0 +1,3 @@
+- [x] Atualizar `delivery-backend/src/app.js` para carregar `.env` explicitamente da raiz (onde está o `.env`)
+- [x] Reiniciar o backend (`npm run dev`) e validar que `MONGODB_URI` agora é carregado
+- [x] Resolver `ECONNREFUSED` (ajuste/garanta MongoDB rodando e URI/host/porta corretos)
