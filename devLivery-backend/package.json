@@ -1,11 +1,11 @@
 {
-  "name": "delivery-backend",
+  "name": "devLivery-backend",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "nodemon src/app.js"
+    "dev": "nodemon -r dotenv/config src/app.js"
   },
   "keywords": [],
   "author": "",

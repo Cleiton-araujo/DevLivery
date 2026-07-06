@@ -1,23 +1,20 @@
-// 1. Carrega as variáveis de ambiente primeiro
+// 1. ISSO DEVE FICAR NA LINHA 1, ANTES DE QUALQUER OUTRO IMPORT
 import dotenv from 'dotenv';
-dotenv.config();
+dotenv.config(); 
 
-// 2. Importações das dependências e configurações
+// 2. Só agora você importa os arquivos locais do seu projeto
 import express from 'express';
-import connectDB from './config/db.js';
-
-// 3. Importações das Rotas 
+import connectDB from './db/connectMongo.js'; // Ajustado para o seu novo caminho
 import authRoutes from './routes/authRoutes.js';
 import productRoutes from './routes/productRoutes.js';
-import orderRoutes from './routes/orderRoutes.js'; // <-- IMPORTAÇÃO CORRIGIDA AQUI
+import orderRoutes from './routes/orderRoutes.js';
 
 // Inicializa o Banco de Dados
 connectDB();
 
 const app = express();
-
-// Middleware para ler JSON no corpo das requisições
 app.use(express.json());
+
 
 // 4. Declaração dos Endpoints da API
 app.use('/api/auth', authRoutes);
